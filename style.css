@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-white: #FFFFFF;
+    --color-blue: #1B244A;
+    --color-orange: #FF6F59;
+    --color-light-blue: #4DA8DA;
+    --color-yellow: #FFC300;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 100px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--color-blue);
+}
+
+h2{
+    color: var(--color-white);
+    margin-bottom: 20px;
+}
