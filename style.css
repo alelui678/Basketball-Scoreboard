@@ -5,25 +5,87 @@
 }
 
 :root{
+    --color-black: #000000;
     --color-white: #FFFFFF;
     --color-blue: #1B244A;
-    --color-orange: #FF6F59;
-    --color-light-blue: #4DA8DA;
-    --color-yellow: #FFC300;
-}
-
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    padding: 100px;
+    --color-light-blue: #9AABD8;
+    --color-red: #FF0000;
 }
 
 .container {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
+    align-items: center;
     background-color: var(--color-blue);
+    padding: 200px;
 }
 
 h2{
     color: var(--color-white);
     margin-bottom: 20px;
+    font-size: 200px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.score-board {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.score-point {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 500px;
+    background-color: var(--color-black);
+}
+
+.score-point span {
+    color: var(--color-red);
+    font-size: 250px;
+    font-family: 'Cursed Timer ULiL', sans-serif;                                  
+}
+
+.increasing-box {
+    margin-top: 20px; 
+}
+
+.increasing-box button {
+    font-size: 30px;
+    margin: 10px;
+    padding: 25px 20px 20px 20px;
+    cursor: pointer;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    border-radius: 20px;
+    border: 1px solid var(--color-light-blue);
+    color: var(--color-light-blue);
+    background-color: var(--color-blue);
+}
+
+.increasing-box button:hover {
+    background-color: var(--color-light-blue);
+    color: var(--color-blue);
+    transition: 0.3s;
+}
+
+#reset-btn {
+    padding: 20px;
+    font-size: 25px;
+    background-color: var(--color-red);
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    color: var(--color-light-blue);
+}
+
+#reset-btn:hover {
+    cursor: pointer;
+    background-color: var(--color-light-blue);
+    color: var(--color-red);
+    padding: 30px;
+    font-size: 35px;
+    transition: 0.3s;
 }
